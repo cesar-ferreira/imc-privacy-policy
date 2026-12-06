@@ -1,0 +1,105 @@
+# Privacy Policy — Minha 5x2
+
+_Last updated: December 5, 2026_
+
+Minha 5x2 helps employees and businesses in Brazil adapt the 5x2 work schedule to the new law: your week and hours,
+logging the day, the month's days off, overtime, holidays, vacation and, for whoever manages a team, everyone's monthly
+schedule. It was built to work with no account, no server and no internet: **what you enter stays on your phone**. This
+policy explains what the app uses, why, and what happens on the free plan, which shows ads.
+
+## 1. What stays on your phone
+
+Your schedule (type, days off, hours and where you work), the days you log, your salary and hourly rate, the holidays
+you add, vacation, the schedules you receive, swap proposals, the team (each person's nickname and role, each month's
+schedule, absences and who covered them) and your settings are stored only on the device. The law, hours and salary
+calculations, PDFs, spreadsheets and QR codes are made on the phone itself, and reminders are scheduled on it. We have
+no server, create no account and receive no copy of this data. The app's database is excluded from the system's
+automatic cloud backup and from device-to-device transfer.
+
+Your city comes from an IBGE list built into the app: Minha 5x2 does not use your location. Team members are added
+only with the nickname and role you type; the app does not read your contacts.
+
+## 2. Permissions
+
+Each permission is requested only when you use the feature, and the app keeps working if you say no. Minha 5x2 does
+not ask for location, contacts, calendar, microphone, photos or storage access.
+
+| Permission | What for |
+|---|---|
+| Notifications | Remind you at the end of your shift ("How did today go?"), about next month's days off, the team's day 20 and your backup, at the times you choose. |
+| Exact alarm (Android) | Remind you on time at the end of your shift. Without it, the reminder may be a few minutes late. |
+| Camera | Only to read a schedule QR code. No photo is taken or saved. |
+| Tracking (iPhone) | Asked only on the free plan, for ads (section 4). Without it, ads are not personalized. |
+| Files | Not a permission: the backup, spreadsheet, PDF and `.escala` schedule file are saved and opened through the system picker, only where you choose. |
+
+On Android, the app also declares internet and store access (ads and purchases) and, through Google's libraries, the
+advertising ID. None of them gives access to your data in the app.
+
+## 3. Schedules, documents, backup and sharing
+
+Something only leaves the device when you send it: your schedule by QR code or `.escala` file, the team schedule, a
+swap proposal or its reply, the month summary as PDF or spreadsheet, the monthly board, a backup or an email to
+support. The app never sends anything on its own. You choose the destination (WhatsApp, email, cloud, memory card);
+from then on, the policy of the service you chose applies.
+
+- **Your salary never goes into a file meant for sharing.** QR codes, schedules, proposals, replies, PDFs, spreadsheets
+  and the board carry only the schedule and hours. For the team, only each person's nickname and role; the reason for
+  an absence is not shown to the team.
+- **The backup carries everything, salary included,** and it is a file you save and keep yourself. The Premium
+  automatic copy is saved only to the folder you choose on the phone.
+- **Camera:** the QR code is read on the device, and the camera image is neither stored nor sent. On Android, reading
+  uses Google's ML Kit, which sends Google technical diagnostics and usage data (device model and OS, app version, scan
+  performance and a per-installation identifier), never the image or the QR content. On iPhone, reading uses the
+  system's own feature.
+- In an email to support, phone details (model and versions) are included only if you leave that option on, never your
+  schedule, salary or team, and the email goes out through your own email app.
+
+## 4. Ads (free plan)
+
+The free plan shows ads from **Google AdMob**. To serve and measure ads, Google may collect the device's advertising
+ID, the IP address (and the approximate location derived from it), technical information about the device and system,
+and interactions with ads.
+
+- Where the law requires it (such as the European Economic Area, the United Kingdom and Switzerland), the app asks for
+  your consent first, through Google's consent platform, and you can change your choice later.
+- On iPhone, the system asks whether the app may track you across apps; without permission, the advertising ID is not
+  used.
+- Ad requests carry nothing from your schedule, salary or team.
+- On **Premium** there are no ads and the ads SDK is not started.
+
+How Google uses this data: <https://policies.google.com/technologies/partner-sites>.
+
+## 5. Purchases
+
+Subscriptions and the lifetime purchase are processed by **Google Play** or the **App Store**. We do not receive your
+payment details; the app only asks the store whether Premium is active.
+
+## 6. Internet
+
+The app uses the internet only for ads (free plan), for the store (purchases and restoring purchases) and, on Android,
+for the QR reader metrics described in section 3. Schedules, the law, logs, the team and documents work offline.
+
+## 7. Children
+
+The app is made for working people and is not directed at children under 13. It does not knowingly collect data from
+children.
+
+## 8. How long and how to delete
+
+Data stays on the phone until you delete it. In **Settings › Backup & data › Erase all data** the app goes back to
+new; uninstalling the app also erases everything. Backups, spreadsheets, PDFs and schedules you saved or sent stay
+wherever you put them. Since we keep none of your data, there is nothing to delete on our side; requests about ad data
+can be made to Google in the ad settings of your account or device.
+
+## 9. Your rights
+
+You have the rights provided by the LGPD (Brazil), the GDPR (Europe) and similar laws. Contact us at the email below
+with any question or request; we reply within 30 days.
+
+## 10. Changes
+
+If this policy changes, the date at the top is updated and relevant changes are announced in the app.
+
+## 11. Contact
+
+Apps Sphere — apps.sphere.25@gmail.com

@@ -21,5 +21,6 @@ Políticas de privacidade dos apps da Apps Sphere, publicadas como texto (Markdo
 | Kuido | `pet` | [pet-policy-privacy](pet-policy-privacy) | [english-pet-policy-privacy](english-pet-policy-privacy) |
 | AutoGerente | `vehicle` | [vehicle-policy-privacy](vehicle-policy-privacy) | [english-vehicle-policy-privacy](english-vehicle-policy-privacy) |
 | Shopping List | `shopeasy` | [shopeasy-policy-privacy](shopeasy-policy-privacy) | [english-shopeasy-policy-privacy](english-shopeasy-policy-privacy) |
+| Minha 5x2 | `escala` | [escala-policy-privacy](escala-policy-privacy) | [english-escala-policy-privacy](english-escala-policy-privacy) |
 
 Os outros arquivos são de apps anteriores ao Sphere Core e seguem os nomes que já estão nas lojas.

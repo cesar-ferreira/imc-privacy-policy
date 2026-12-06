@@ -1,0 +1,105 @@
+# Política de Privacidade — Minha 5x2
+
+_Última atualização: 5 de dezembro de 2026_
+
+A Minha 5x2 ajuda funcionários e empresas a adaptar a escala 5x2 à nova lei: a semana e o horário, o registro do dia,
+as folgas do mês, a hora extra, os feriados, as férias e, para quem cuida de uma equipe, a escala do mês de todos. Ela
+foi feita para funcionar sem conta, sem servidor e sem internet: **o que você cadastra fica no seu celular**. Esta
+política explica o que o app usa, para quê, e o que acontece no plano grátis, que tem anúncios.
+
+## 1. O que fica no seu celular
+
+A sua escala (tipo, folgas, horários e o lugar onde você trabalha), os dias que você registra, o salário e o valor da
+hora, os feriados que você cria, as férias, as escalas que você recebe, as propostas de troca, a equipe (o apelido e a
+função de cada pessoa, a escala de cada mês, as faltas e quem cobriu) e os seus ajustes são gravados apenas no
+armazenamento do aparelho. As contas da lei, das horas e do salário, os PDFs, as planilhas e os QR são feitos no próprio
+celular, e os avisos são agendados nele. Nós não temos servidor, não criamos conta e não recebemos uma cópia desses
+dados. O banco do app fica fora do backup automático do sistema na nuvem e da transferência entre aparelhos.
+
+A cidade vem de uma lista do IBGE que já está dentro do app: a Minha 5x2 não usa a sua localização. As pessoas da equipe
+entram só com o apelido e a função que você digita; o app não lê a sua agenda de contatos.
+
+## 2. Permissões
+
+Cada permissão é pedida só quando você usa o recurso, e o app continua funcionando se você negar. A Minha 5x2 não pede
+localização, contatos, calendário, microfone, fotos nem acesso ao armazenamento.
+
+| Permissão | Para quê |
+|---|---|
+| Notificações | Avisar no fim do turno ("Como foi hoje?"), lembrar das folgas do mês seguinte, do dia 20 da equipe e do backup, nos horários que você escolher. |
+| Alarme exato (Android) | Avisar na hora certa no fim do turno. Sem ele, o aviso pode atrasar alguns minutos. |
+| Câmera | Só para ler o QR de uma escala. Nenhuma foto é tirada nem guardada. |
+| Rastreamento (iPhone) | Perguntado só no plano grátis, para os anúncios (seção 4). Sem permissão, o anúncio não é personalizado. |
+| Arquivos | Não é uma permissão: o backup, a planilha, o PDF e a escala em arquivo `.escala` são salvos e abertos pelo seletor do sistema, só onde você escolher. |
+
+No Android, o app também declara o acesso à internet e à loja (anúncios e compras) e, pelas bibliotecas do Google,
+o identificador de publicidade. Nenhuma delas dá acesso aos seus dados do app.
+
+## 3. Escalas, documentos, backup e compartilhamento
+
+Algo só sai do aparelho quando você manda: a sua escala por QR ou arquivo `.escala`, a escala da equipe, uma proposta
+de troca ou a resposta a ela, o resumo do mês em PDF ou planilha, o quadro do mês, um backup ou um e-mail para o suporte.
+O app nunca envia nada sozinho. Você escolhe o destino (WhatsApp, e-mail, nuvem, cartão de memória); a partir daí, vale
+a política do serviço que você escolheu.
+
+- **O salário nunca vai em arquivo de compartilhar.** QR, escala, proposta, resposta, PDF, planilha e quadro levam só a
+  escala e as horas. Da equipe, só o apelido e a função de cada pessoa; o motivo de uma falta não aparece para a equipe.
+- **O backup leva tudo, inclusive o salário,** e é um arquivo que você mesmo salva e guarda. A cópia automática do
+  Premium é gravada só na pasta que você escolher no celular.
+- **Câmera:** o QR é lido no próprio aparelho e a imagem da câmera não é guardada nem enviada. No Android, a leitura usa
+  o ML Kit do Google, que envia ao Google dados técnicos de diagnóstico e uso (modelo e sistema do aparelho, versão do
+  app, desempenho da leitura e um identificador da instalação), nunca a imagem nem o conteúdo do QR. No iPhone, a
+  leitura usa o recurso do próprio sistema.
+- No e-mail para o suporte, os dados do celular (modelo e versões) só vão se você deixar essa opção ligada, nunca a sua
+  escala, o salário ou a equipe, e o e-mail sai pelo seu próprio app de e-mail.
+
+## 4. Anúncios (plano grátis)
+
+O plano grátis mostra anúncios do **Google AdMob**. Para exibir e medir anúncios, o Google pode coletar o identificador
+de publicidade do aparelho, o endereço IP (e a localização aproximada derivada dele), informações técnicas do aparelho
+e do sistema e as interações com os anúncios.
+
+- Onde a lei exige (como Espaço Econômico Europeu, Reino Unido e Suíça), o app pede seu consentimento antes, pela
+  plataforma de consentimento do Google, e você pode mudar a escolha depois.
+- No iPhone, o sistema pergunta se o app pode rastrear você entre apps; sem permissão, o identificador de publicidade
+  não é usado.
+- O pedido de anúncio não leva nada da sua escala, do salário ou da equipe.
+- No **Premium** não há anúncios e o SDK de anúncios não é iniciado.
+
+Como o Google usa esses dados: <https://policies.google.com/technologies/partner-sites>.
+
+## 5. Compras
+
+As assinaturas e a compra vitalícia são processadas pelo **Google Play** ou pela **App Store**. Nós não recebemos seus
+dados de pagamento; o app só consulta a loja para saber se o Premium está ativo.
+
+## 6. Internet
+
+O app usa a internet apenas para os anúncios (plano grátis), para a loja (compras e restaurar compras) e, no Android,
+para as métricas do leitor de QR descritas na seção 3. A escala, a lei, os registros, a equipe e os documentos funcionam
+sem conexão.
+
+## 7. Crianças
+
+O app é feito para quem trabalha e não é direcionado a menores de 13 anos. Ele não coleta intencionalmente dados de
+crianças.
+
+## 8. Por quanto tempo e como apagar
+
+Os dados ficam no celular até você apagá-los. Em **Ajustes › Backup e dados › Apagar todos os dados** o app volta a ficar
+como novo; desinstalar o app também apaga tudo. Backups, planilhas, PDFs e escalas que você salvou ou enviou continuam
+onde você os deixou. Como não guardamos seus dados, não há o que apagar do nosso lado; pedidos sobre dados de anúncios
+podem ser feitos ao Google nas configurações de anúncios da sua conta ou do aparelho.
+
+## 9. Seus direitos
+
+Você tem os direitos previstos na LGPD (Brasil), no GDPR (Europa) e em leis semelhantes. Fale com a gente pelo e-mail
+abaixo para qualquer dúvida ou pedido; respondemos em até 30 dias.
+
+## 10. Mudanças
+
+Se esta política mudar, a data no topo é atualizada e as mudanças relevantes são avisadas no app.
+
+## 11. Contato
+
+Apps Sphere — apps.sphere.25@gmail.com
