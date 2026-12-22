@@ -2,7 +2,7 @@
 
 **Aplicativo:** Easy BMI Calculator (`br.com.appssphere.imc`)
 **Desenvolvedor:** AppsSphere
-**Última atualização:** 25 de setembro de 2026
+**Última atualização:** 22 de dezembro de 2026
 
 Esta Política de Privacidade descreve como o aplicativo de Cálculo de IMC coleta, usa, armazena e exclui as informações fornecidas pelos usuários.
 
@@ -18,10 +18,10 @@ O aplicativo solicita os seguintes dados do usuário para o cálculo do IMC:
 Essas informações são utilizadas **apenas** para o cálculo do IMC, são processadas somente no seu dispositivo e **não são armazenadas**, enviadas a servidores ou compartilhadas com terceiros.
 
 ### 1.2 Preferências salvas no dispositivo
-O aplicativo salva apenas no seu dispositivo as unidades de medida escolhidas (kg, lb, cm etc.) e se a versão sem anúncios está ativa. Esses dados não saem do seu dispositivo.
+O aplicativo salva apenas no seu dispositivo as unidades de medida (kg, lb, cm etc.) e o tipo de cálculo (adulto ou criança) escolhidos e se a versão sem anúncios está ativa. Esses dados não saem do seu dispositivo.
 
 ### 1.3 Anúncios
-O aplicativo exibe anúncios do **Google AdMob** para apoiar a manutenção e o desenvolvimento do serviço. O AdMob pode coletar o identificador de publicidade do dispositivo e dados de interação com anúncios para exibir e medir a publicidade. Não temos controle nem acesso a esses dados. Consulte a política do Google: https://policies.google.com/privacy
+O aplicativo exibe anúncios do **Google AdMob** para apoiar a manutenção e o desenvolvimento do serviço. O AdMob pode coletar o identificador de publicidade do dispositivo, o endereço IP e dados de interação com anúncios para exibir e medir a publicidade. Não temos controle nem acesso a esses dados. Consulte a política do Google: https://policies.google.com/privacy
 
 ### 1.4 Compras
 Compras e assinaturas são processadas pelo Google Play ou pela App Store. Não temos acesso aos seus dados de pagamento.
@@ -35,7 +35,7 @@ As informações são utilizadas unicamente para:
 
 ## 3. Compartilhamento de Informações
 
-Nós **não compartilhamos** informações pessoais fornecidas pelos usuários com terceiros. O único dado que sai do dispositivo é o identificador de publicidade, coletado diretamente pelo Google AdMob conforme descrito no item 1.3.
+Nós **não compartilhamos** informações pessoais fornecidas pelos usuários com terceiros. Os únicos dados que saem do dispositivo são os coletados diretamente pelo Google AdMob, conforme descrito no item 1.3.
 
 ## 4. Retenção de Dados
 

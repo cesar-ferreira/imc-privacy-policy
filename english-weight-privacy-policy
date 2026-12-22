@@ -1,48 +1,75 @@
-# Privacy Policy
+# Privacy Policy — My Weight
 
-This Privacy Policy describes how the My Weight Easy app collects, uses, and protects information provided by users.
+**Last updated:** December 22, 2026
+
+This Privacy Policy describes how the **My Weight** app ("app", "we") collects, uses, stores, retains and deletes user information. The app works offline, does not require an account and has no servers of its own to store user data.
 
 ## 1. Information Collected
 
-### 1.1 Personal Information
-The app requests the following user data to calculate BMI:
-- Weight
-- Height
+### 1.1 Data you enter
+To log weigh-ins, follow your goal and calculate BMI, the app may ask for the following, for each profile:
+- Full name
+- Date of birth
 - Age
 - Gender
+- Goal weight
+- Weight and height of each weigh-in, with date and time
 
-This information is used **only** to calculate BMI and **is not stored** or shared with third parties.
+This data is stored **only on your device**. It is **not sent** to us or shared with third parties.
 
-### 1.2 Google Analytics
-The app uses **Google Analytics** to collect anonymous information about app usage, such as:
-- Frequency of use
-- Most popular features
-- Errors and crashes
+### 1.2 Ads (Google AdMob)
+The app shows ads provided by **Google AdMob**. To serve and measure ads, Google may automatically collect information such as the device's advertising ID, IP address, approximate location, device information and interactions with the ads. Google collects this data directly, and we have no access to it. Learn more: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and [Google Privacy Policy](https://policies.google.com/privacy).
 
-This data is used to improve the user experience and app performance. No personally identifiable information is collected or stored by Google Analytics.
-
-### 1.3 Advertising
-The app displays third-party advertisements to support the maintenance and development of the service. These ads may use cookies and similar technologies to personalize the user experience. We have no control over the information collected by third parties for advertising purposes. We recommend that you consult the privacy policies of these advertisers for more information about how they use your data.
+### 1.3 In-app purchases
+Subscriptions and purchases are processed by **Google Play** (Android) or the **App Store** (iOS). We do not receive or store payment details, such as card numbers. The app only checks, on the device, whether the subscription is active.
 
 ## 2. Use of Information
 
-Information provided by users is used solely to:
-- Calculate BMI
-- Collect anonymous usage statistics via Google Analytics
-- Display third-party advertisements
+The information is used solely to:
+- Calculate BMI and show the history, the charts and the progress toward the goal
+- Show third-party ads (Google AdMob)
+- Unlock premium features for subscribers
 
-## 3. Sharing of Information
+## 3. Storage and Sharing
 
-We do not share personal information provided by users with third parties. However, third parties (such as advertisers) may collect anonymized data to personalize the advertising displayed on the app.
+- All the data you enter is stored locally on the device, in the app's internal database.
+- We **do not share** personal information with third parties.
+- The **backup** feature (export, import and share) creates a local file that is saved or sent only when **you** choose to do so and to the destination **you** select. We do not receive this file.
 
-## 4. Security
+## 4. Data Retention
 
-We implement appropriate security measures to protect user data from unauthorized access, alteration, disclosure, or destruction. However, please keep in mind that no method of transmission over the Internet or electronic storage is 100% secure.
+- **We do not store or retain user data on our servers**, because the app does not send personal data or measurements off the device.
+- The data you enter stays on your device **until you delete it** in the app or **uninstall the app**.
+- Backup files you exported or shared stay where you put them until you delete them.
+- Data collected by Google AdMob and by the app stores is retained according to the policies of Google ([How Google retains data](https://policies.google.com/technologies/retention)) and Apple.
 
-## 5. Changes to This Policy
+## 5. Data Deletion
 
-This privacy policy may be changed from time to time. Any changes will be reflected on this page, and we recommend that you review this policy periodically.
+You can delete your data at any time in the following ways:
 
-## 6. Contact
+1. **In the app (everything):** open the side menu → **Data** → tap **Delete** → confirm. All data is permanently removed from the device.
+2. **In the app (part of it):** delete any user or measurement on its own screen.
+3. **By uninstalling the app:** this removes all data stored locally.
+4. **Backups:** delete any backup files you exported or shared.
+5. **Ad data:** reset or delete the advertising ID in your device settings (Android: *Settings → Google → Ads*; iOS: *Settings → Privacy & Security → Tracking*).
+6. **By email:** send a deletion request to **apps.sphere.25@gmail.com** with the subject "Data deletion — My Weight". We will reply within **30 days**. Because we do not store personal data on servers, we will guide you through deleting it on your device and with Google or Apple, when applicable.
 
-If you have any questions about this privacy policy, please contact us at apps.sphere.25@gmail.com or visit our GitHub page.
+## 6. Security
+
+Your data is protected by the app's internal storage on your device. We recommend keeping the device locked with a password or biometrics. No method of electronic storage is 100% secure.
+
+## 7. Children's Privacy
+
+The app is not directed at children under 13 and does not knowingly collect data from children.
+
+## 8. Your Rights
+
+Under the LGPD (Brazilian Law No. 13,709/2018), the GDPR and other applicable laws, you have the right to access, correct, export and delete your data. Because the data stays on your device, you can exercise these rights directly in the app or by contacting us.
+
+## 9. Changes to This Policy
+
+This policy may be updated from time to time. Changes will be published on this page with a revised date.
+
+## 10. Contact
+
+If you have questions or requests about this Privacy Policy, contact us at **apps.sphere.25@gmail.com**
